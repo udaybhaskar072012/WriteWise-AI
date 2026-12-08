@@ -7,7 +7,7 @@ st.set_page_config(
         page_icon="✍️"
         )
 
-        st.title("✍️ WriteWise AI")
+st.title("✍️ WriteWise AI")
         st.caption("Your personal English writing assistant")
 
         def correct_grammar(text):

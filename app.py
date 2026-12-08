@@ -8,7 +8,7 @@ st.set_page_config(
         )
 
 st.title("✍️ WriteWise AI")
-        st.caption("Your personal English writing assistant")
+st.caption("Your personal English writing assistant")
 
         def correct_grammar(text):
             rules = [
